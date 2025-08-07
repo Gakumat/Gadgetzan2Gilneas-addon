@@ -1,0 +1,9 @@
+## Interface: 110000
+## Title: Gadgetzan2Gilneas
+## Author: Gakumat
+## Version: 0.1.0
+## Notes: Finds travel routes across Azeroth.
+
+Core.lua
+Data.lua
+# UI.xml
